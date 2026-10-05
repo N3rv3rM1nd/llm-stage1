@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/*.bin
+data/dict.pkl
+
+# Checkpoints / weights
+*.pt
+
+# Logs
+*.log
